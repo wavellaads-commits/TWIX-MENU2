@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم وكوفي شوب TWIX - المنيو</title>
+    <style>
+        /* الأنماط الأساسية (CSS) - الألوان البنية والذهبية */
+        :root {
+            --primary-bg: #A07D5E; /* بني دافئ للخلفية */
+            --secondary-bg: #5B4335; /* بني داكن للأقسام */
+            --text-color: #F5F5DC; /* بيج فاتح للنص */
+            --highlight-color: #C8A870; /* ذهبي للعناوين */
+            --font-family: 'Arial', 'Tahoma', sans-serif; 
+        }
+
+        body {
+            background-color: var(--primary-bg);
+            color: var(--text-color);
+            font-family: var(--font-family);
+            margin: 0;
+            padding: 0;
+            text-align: right;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0 20px;
+        }
+
+        .logo-text {
+            color: var(--highlight-color);
+            font-size: 3em;
+            margin: 10px 0;
+            letter-spacing: 5px;
+        }
+
+        h1 {
+            color: var(--highlight-color);
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: var(--highlight-color);
+            border-bottom: 2px solid var(--highlight-color);
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+
+        .menu-section {
+            background-color: var(--secondary-bg);
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px dotted rgba(245, 245, 220, 0.3);
+        }
+
+        .item-name {
+            font-weight: bold;
+        }
+
+        .item-price {
+            color: var(--highlight-color);
+            font-weight: bold;
+        }
+
+        .special-offer {
+            color: #FFD700; /* لون ذهبي لامع للعروض */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-text">TWIX</div>
+            <h1>مطعم وكوفي شوب TWIX</h1>
+            <p>نكهة فريدة، أجواء راقية، وتجربة لا تُنسى. أهلاً بك في عالم TWIX!</p>
+            <p style="color: var(--highlight-color);">**متاح توصيل الطلبات ديلفرى.**</p>
+        </header>
+
+        <div id="menu">
+            <h2>الوجبات والساندويتشات</h2>
+            <div class="menu-section">
+                <div class="menu-item"><span class="item-name">ساندويتش بيف برجر</span><span class="item-price">35 NIS</span></div>
+                <div class="menu-item"><span class="item-name">ساندويتش بيف برجر بالجبنة</span><span class="item-price">38 NIS</span></div>
+                <div class="menu-item"><span class="item-name">فطيرة دجاج</span><span class="item-price">42 NIS</span></div>
+                <div class="menu-item"><span class="item-name">ساندويتش دجاج بانيه</span><span class="item-price">40 NIS</span></div>
+                <div class="menu-item"><span class="item-name">ساندويتش تشكن بيتزا</span><span class="item-price">42 NIS</span></div>
+                <div class="menu-item"><span class="item-name">ساندويتش دجاج بالذرة</span><span class="item-price">42 NIS</span></div>
+                <div class="menu-item"><span class="item-name">ساندويتش فاهيتا</span><span class="item-price">40 NIS</span></div>
+                <div class="menu-item"><span class="item-name">ساندويتش كرسبي</span><span class="item-price">42 NIS</span></div>
+                <div class="menu-item"><span class="item-name">فطيرة توكس</span><span class="item-price">42 NIS</span></div>
+            </div>
+
+            <h2>المعجنات</h2>
+            <div class="menu-section">
+                <div class="menu-item"><span class="item-name">بيتزا خضار</span><span class="item-price">25 NIS</span></div>
+                <div class="menu-item"><span class="item-name">بيتزا ذرة</span><span class="item-price">25 NIS</span></div>
+                <div class="menu-item"><span class="item-name">بيتزا مارجريتا</span><span class="item-price">23 NIS</span></div>
+                <div class="menu-item"><span class="item-name">بيتزا دجاج</span><span class="item-price">30 NIS</span></div>
+                <div class="menu-item"><span class="item-name">منقوشة مكس</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">منقوشة جبنة بيضاء</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">منقوشة زعتر</span><span class="item-price">10 NIS</span></div>
+            </div>
+
+            <h2>السلطات والمقبلات</h2>
+            <div class="menu-section">
+                <div class="menu-item"><span class="item-name">سلطة تركية</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">ذرة بالمايونيز</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">مخللات</span><span class="item-price">6 NIS</span></div>
+                <div class="menu-item"><span class="item-name">صحن بطاطا مقلية</span><span class="item-price">10 NIS</span></div>
+            </div>
+
+            <h2>الحلويات</h2>
+            <div class="menu-section">
+                <div class="menu-item"><span class="item-name">بفاريا</span><span class="item-price">20 NIS</span></div>
+                <div class="menu-item"><span class="item-name">كريب بالنوتيلا</span><span class="item-price">30 NIS</span></div>
+                <div class="menu-item"><span class="item-name">حلا توكس</span><span class="item-price">25 NIS</span></div>
+                <div class="menu-item"><span class="item-name">خاص - كاسة كورنفلكس</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">كنافة شعر بالنوتيلا</span><span class="item-price">20 NIS</span></div>
+            </div>
+
+            <h2>المشروبات (ساخنة وباردة)</h2>
+            <div class="menu-section">
+                <div class="menu-item"><span class="item-name">قهوة سنجل</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">قهوة دبل</span><span class="item-price">12 NIS</span></div>
+                <div class="menu-item"><span class="item-name">نسكافيه</span><span class="item-price">12 NIS</span></div>
+                <div class="menu-item"><span class="item-name">قهوة عليت</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">كابتشينو</span><span class="item-price">12 NIS</span></div>
+                <div class="menu-item"><span class="item-name">شاي / شاي لاتيه</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item special-offer"><span class="item-name">عرض خاص سنكرز: قهوة سنجل / عليت + شوكليت</span><span class="item-price">18 NIS</span></div>
+
+                <div style="height: 10px;"></div>
+
+                <div class="menu-item"><span class="item-name">عصير أناس</span><span class="item-price">12 NIS</span></div>
+                <div class="menu-item"><span class="item-name">عصير ليمون</span><span class="item-price">12 NIS</span></div>
+                <div class="menu-item"><span class="item-name">مياه صغيرة</span><span class="item-price">5 NIS</span></div>
+                <div class="menu-item"><span class="item-name">مياه كبيرة</span><span class="item-price">10 NIS</span></div>
+                <div class="menu-item"><span class="item-name">كوكاكولا / سبرايت / اكس ال</span><span class="item-price">20 NIS</span></div>
+                <div class="menu-item"><span class="item-name">كلوب كولا</span><span class="item-price">20 NIS</span></div>
+                <div class="menu-item special-offer"><span class="item-name">عرض خاص سنكرز: عصير أناناس + شوكليت</span><span class="item-price">20 NIS</span></div>
+            </div>
+            
+            <h2>النرجيلة</h2>
+            <div class="menu-section">
+                <div class="menu-item"><span class="item-name">نرجيلة فاخر</span><span class="item-price">50 NIS</span></div>
+                <div class="menu-item"><span class="item-name">خدمة نرجيلة 3 فحمات</span><span class="item-price">30 NIS</span></div>
+                <div class="menu-item"><span class="item-name">خدمة توليع فحم</span><span class="item-price">20 NIS</span></div>
+            </div>
+        </div>
+
+        <footer>
+            <p style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--highlight-color);">
+                متاح تنفيذ ورش عمل للمؤسسات الدولية والمحلية مع توفير كافة اللوجستيات. | اطلب فاتورتك من الجرسون.
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
